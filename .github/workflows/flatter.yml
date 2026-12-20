@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       apps:
-        description: 'Apps to build (comma-separated: expenses,loci,pinepal,simplesync,speedometer,camera,flex,tutanota or "all")'
+        description: 'Apps to build (comma-separated: expenses,loci,pinepal,simplesync,speedometer,camera,battery,flex,tutanota or "all")'
         required: true
         type: string
         default: 'all'
@@ -39,13 +39,14 @@ jobs:
               simplesync)  echo 'io.github.nico359.simplesync.json' ;;
               speedometer) echo 'io.github.nico359.speedometer.json' ;;
               camera)      echo 'io.github.nico359.camera.json' ;;
+              battery)     echo 'io.github.nico359.battery.json' ;;
               flex)        echo 'io.github.brandonp2412.flex/io.github.brandonp2412.flex.yml' ;;
               tutanota)    echo 'com.tutanota.Tutanota/com.tutanota.Tutanota.json' ;;
             esac
           }
 
           INPUT="${{ inputs.apps }}"
-          ALL="expenses loci pinepal simplesync speedometer camera flex tutanota"
+          ALL="expenses loci pinepal simplesync speedometer camera battery flex tutanota"
 
           if [ "${INPUT}" = "all" ]; then
             NAMES="${ALL}"
@@ -72,7 +73,7 @@ jobs:
               FILES_AARCH64="${FILES_AARCH64}${path}"$'\n'
             fi
             case "${name}" in
-              expenses|loci|pinepal|simplesync|speedometer|camera)
+              expenses|loci|pinepal|simplesync|speedometer|camera|battery)
                 NEED_GNOME=true ;;
               flex)
                 NEED_FREEDESKTOP=true
