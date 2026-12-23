@@ -26,7 +26,7 @@ jobs:
       files-aarch64: ${{ steps.set.outputs.files-aarch64 }}
       need-gnome: ${{ steps.set.outputs.need-gnome }}
       need-freedesktop: ${{ steps.set.outputs.need-freedesktop }}
-      need-llvm21: ${{ steps.set.outputs.need-llvm21 }}
+      need-llvm23: ${{ steps.set.outputs.need-llvm23 }}
       need-electron: ${{ steps.set.outputs.need-electron }}
     steps:
       - id: set
@@ -56,7 +56,7 @@ jobs:
 
           NEED_GNOME=false
           NEED_FREEDESKTOP=false
-          NEED_LLVM21=false
+          NEED_LLVM23=false
           NEED_ELECTRON=false
 
           FILES_X86_64=""
@@ -77,10 +77,9 @@ jobs:
                 NEED_GNOME=true ;;
               flex)
                 NEED_FREEDESKTOP=true
-                NEED_LLVM21=true ;;
+                NEED_LLVM23=true ;;
               tutanota)
                 NEED_FREEDESKTOP=true
-                NEED_LLVM21=true
                 NEED_ELECTRON=true ;;
             esac
           done
@@ -108,7 +107,7 @@ jobs:
 
           echo "need-gnome=${NEED_GNOME}" >> $GITHUB_OUTPUT
           echo "need-freedesktop=${NEED_FREEDESKTOP}" >> $GITHUB_OUTPUT
-          echo "need-llvm21=${NEED_LLVM21}" >> $GITHUB_OUTPUT
+          echo "need-llvm23=${NEED_LLVM23}" >> $GITHUB_OUTPUT
           echo "need-electron=${NEED_ELECTRON}" >> $GITHUB_OUTPUT
 
   flatter:
@@ -166,13 +165,15 @@ jobs:
         run: |
           flatpak install -y flathub \
             org.freedesktop.Platform//25.08 \
-            org.freedesktop.Sdk//25.08
+            org.freedesktop.Sdk//25.08 \
+            org.freedesktop.Platform//26.08 \
+            org.freedesktop.Sdk//26.08
 
-      - name: Install LLVM21 extension
-        if: ${{ needs.matrix.outputs.need-llvm21 == 'true' }}
+      - name: Install LLVM23 extension
+        if: ${{ needs.matrix.outputs.need-llvm23 == 'true' }}
         run: |
           flatpak install -y flathub \
-            org.freedesktop.Sdk.Extension.llvm21//25.08
+            org.freedesktop.Sdk.Extension.llvm23//26.08
 
       - name: Install Electron base app
         if: ${{ needs.matrix.outputs.need-electron == 'true' }}
