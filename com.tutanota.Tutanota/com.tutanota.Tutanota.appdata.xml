@@ -76,6 +76,46 @@
   </supports>
     
     <releases>
+      <release version="377.261215.0" date="2026-12-17">
+        <description>
+	  <p>
+	    Check out the release notes on GitHub:
+        https://github.com/tutao/tutanota/releases/tutanota-desktop-release-377.261215.0
+	  </p>
+        </description>
+      </release>
+      <release version="375.261202.1" date="2026-12-04">
+        <description>
+	  <p>
+	    Check out the release notes on GitHub:
+        https://github.com/tutao/tutanota/releases/tutanota-desktop-release-375.261202.1
+	  </p>
+        </description>
+      </release>
+      <release version="373.261126.0" date="2026-11-30">
+        <description>
+	  <p>
+	    Check out the release notes on GitHub:
+        https://github.com/tutao/tutanota/releases/tutanota-desktop-release-373.261126.0
+	  </p>
+        </description>
+      </release>
+      <release version="371.261123.0" date="2026-11-24">
+        <description>
+	  <p>
+	    Check out the release notes on GitHub:
+        https://github.com/tutao/tutanota/releases/tutanota-desktop-release-371.261123.0
+	  </p>
+        </description>
+      </release>
+      <release version="369.261117.1" date="2026-11-18">
+        <description>
+	  <p>
+	    Check out the release notes on GitHub:
+        https://github.com/tutao/tutanota/releases/tutanota-desktop-release-369.261117.1
+	  </p>
+        </description>
+      </release>
       <release version="368.261109.0" date="2026-11-10">
         <description>
 	  <p>

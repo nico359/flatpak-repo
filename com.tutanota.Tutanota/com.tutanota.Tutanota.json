@@ -9,7 +9,6 @@
   "separate-locales": false,
   "finish-args": [
     "--share=ipc",
-    "--device=dri",
     "--socket=wayland",
     "--socket=fallback-x11",
     "--socket=pulseaudio",
@@ -60,8 +59,8 @@
           "dest-filename": "tutanota-unpacked-linux.tar.gz",
           "type": "file",
           "only-arches": ["aarch64"],
-          "sha256": "f1f67db13184e28fe13fbe76fce88e1b23954ab82bb63cf8417c973fac19f555",
-          "url": "https://github.com/nico359/tutanota-arm64/releases/download/tutanota-release-368.261109.0/tutanota-desktop-368.261109.0-unpacked-linux-arm64.tar.gz"
+          "sha256": "3d7e43b96fe8fd9a327ff9ce2ef1a78c721e8a13199eed417b225a1b180c88f4",
+          "url": "https://github.com/nico359/tutanota-arm64/releases/download/tutanota-release-377.261215.0/tutanota-desktop-377.261215.0-unpacked-linux-arm64.tar.gz"
         },
         {
           "type": "script",
