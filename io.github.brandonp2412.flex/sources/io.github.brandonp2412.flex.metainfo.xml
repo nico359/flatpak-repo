@@ -53,6 +53,14 @@
   </screenshots>
 
 <releases>
+    <release version="2.2.54" date="2026-12-23">
+      <description translate="no">
+        <p>Update</p>
+        <ul>
+          <li>See upstream for relevant changes</li>
+        </ul>
+      </description>
+    </release>
     <release version="2.2.47" date="2026-11-16">
       <description translate="no">
         <p>Update</p>
