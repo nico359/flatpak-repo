@@ -15,6 +15,7 @@
         "--device=all",
         "--system-talk-name=net.hadess.SensorProxy",
         "--system-talk-name=com.nokia.SensorService",
+        "--system-talk-name=org.freedesktop.NetworkManager",
         "--filesystem=xdg-pictures/Camera:create",
         "--filesystem=xdg-videos/Camera:create",
         "--filesystem=xdg-data/Trash:create",
@@ -105,7 +106,7 @@
                 {
                     "type" : "git",
                     "url" : "https://github.com/nico359/camera.git",
-                    "tag" : "v0.6.0"
+                    "tag" : "v0.7.0"
                 }
             ]
         }
